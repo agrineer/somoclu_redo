@@ -1,0 +1,32 @@
+INSTALLATION:
+
+Dependentcies:
+
+* NVIDIA driver and cuda toolkit.
+* MPICH libraries
+
+Clone the repository somoclu_redo
+$ git clone https://github.com/agrineer/somoclu_redo
+
+OR extract from a tar file
+$ tar xvfz somoclu_redo.tar
+
+Go to somoclu_redo directory, make a build directory and go into build.
+$ cd somoclu_redo
+$ mkdir build
+$ cd build
+
+If you have a NVIDIA GPU and MPICH libraries, eg.
+
+$ cmake --install-prefix /path/to/install_dir  -DCUDA_DIR=/usr/local/cuda -DMPICH_DIR=/home/user/wrf --fresh ..
+
+Replace directory paths with your own.
+
+If just a GPU:
+$ cmake --install-prefix /path/to/install_dir  -DCUDA_DIR=/usr/local/cuda --fresh ..
+
+If just MPICH:
+$cmake --install-prefix /path/to/install_dir -DMPICH_DIR=/home/user/wrf --fresh ..
+
+If no GPU or MPICH:
+cmake --install-prefix /path/to/install_dir  --fresh ..
