@@ -2,21 +2,20 @@
 
 ** NOTE: This package is under development!! **
 
-This is a package cloned from https://github.com/peterwittek/somoclu and it is used as an educational platform to show students how to work with parallel implementations in machine learning. This is bare bones as the MATLIB, R, and Python interfaces have been removed and only runs on GNU/Linux. Below is Peter Wittek's et al., description of the code:
+This is a package cloned from https://github.com/peterwittek/somoclu and it is used as an educational platform to show students how to work with parallel implementations in machine learning. This is bare bones as the MATLIB, R, and Python interfaces have been removed and only runs on GNU/Linux. Below is Peter Wittek's et al., (edited) description of the code:
 
 Somoclu is a massively parallel implementation of self-organizing maps. It exploits multicore CPUs, it is able to rely on MPI for distributing the workload in a cluster, and it can be accelerated by CUDA. A sparse kernel is also included, which is useful for training maps on vector spaces generated in text mining processes.
 
 Key features:
 
 * Fast execution by parallelization: OpenMP, MPI, and CUDA are supported.
-* Multi-platform: Linux, macOS, and Windows are supported.
+* Platform: Linux.
 * Planar and toroid maps.
 * Rectangular and hexagonal grids.
 * Gaussian and bubble neighborhood functions.
 * Both dense and sparse input data are supported.
 * Large maps of several hundred thousand neurons are feasible.
 * Integration with [Databionic ESOM Tools](http://databionic-esom.sourceforge.net/).
-* [Python](https://somoclu.readthedocs.io/), [R](https://cran.r-project.org/web/packages/Rsomoclu/), [Julia](https://github.com/peterwittek/Somoclu.jl), and [MATLAB](https://github.com/peterwittek/somoclu/tree/master/src/MATLAB) interfaces for the dense CPU and GPU kernels.
 
 For more information, refer to the manuscript about the library [1].
 
@@ -126,13 +125,17 @@ Here n is the number of rows in the file, that is, the number of data instances.
 
 If the input file is sparse, but a dense kernel is invoked, Somoclu will execute and results will be incorrect. Invoking a sparse kernel on a dense input file is likely to lead to a segmentation fault.
 
-# INSTALLATION
+# Installation
 
 Read the INSTALL.txt for instructions on installing.
 
 # Acknowledgment
 
+Original:
 This work was supported by the European Commission Seventh Framework Programme under Grant Agreement Number FP7-601138 PERICLES and by the AWS in Education Machine Learning Grant award.
+
+Redo:
+Agrineer.org
 
 # Citation
 
