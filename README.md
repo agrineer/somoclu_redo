@@ -9,7 +9,7 @@ Somoclu is a massively parallel implementation of self-organizing maps. It explo
 Key features:
 
 * Fast execution by parallelization: OpenMP, MPI, and CUDA are supported.
-* Platform: Linux.
+* Platform: GNU/Linux.
 * Planar and toroid maps.
 * Rectangular and hexagonal grids.
 * Gaussian and bubble neighborhood functions.
